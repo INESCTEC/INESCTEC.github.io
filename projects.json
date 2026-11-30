@@ -8,13 +8,13 @@
         "project_topic": "dd-tools-lv-grids",
         "project_tags": [
             "low-voltage-grids",
-            "dd-tools-lv-grids",
-            "power-systems",
+            "state-estimation",
+            "voltage-prediction",
             "smart-grids",
+            "power-systems",
             "energy-management",
             "energy",
-            "state-estimation",
-            "voltage-prediction"
+            "dd-tools-lv-grids"
         ],
         "top_repositories": [
             {
@@ -56,8 +56,8 @@
         "project_topic": "predigrid",
         "project_tags": [
             "predigrid",
-            "forecasting",
             "energy",
+            "forecasting",
             "forecasting-time-series"
         ],
         "top_repositories": [
@@ -85,8 +85,8 @@
         "project_description": "Software architecture for HEMS that offers a modular way of exploring the systems, incorporating a set of services mainly for consumers, but also for retailers, DSO, and flexibility service providers. The services can be transversal (common to any HEMS flavour, such as account management), energy micro-services and agentic AI-based. Beyond the backend algorithms, it has a specific front end as a mobile app (HEMS connect) whose main goal is to show, inform, and manage the energy consumption of a household and optimise the different eligible loads.",
         "project_topic": "flexihome",
         "project_tags": [
-            "flexihome",
-            "energy"
+            "energy",
+            "flexihome"
         ],
         "top_repositories": [
             {
@@ -167,11 +167,11 @@
         "project_description": "Collaborative analytics for the Energy Sector based on innovative collaborative forecasting algorithms that improve renewable energy or load predictability by combining data from different data owners.",
         "project_topic": "predico",
         "project_tags": [
-            "collaborative-forecasting",
             "data-market",
+            "predico",
             "time-series-forecasting",
-            "ensemble-machine-learning",
-            "predico"
+            "collaborative-forecasting",
+            "ensemble-machine-learning"
         ],
         "top_repositories": [
             {
@@ -199,17 +199,17 @@
         "project_description": "Enershare defines a Data-Driven Reference Architecture for the energy domain, which is compliant with FIWARE, IDSA and GAIA-X. It creates a marketplace based on Blockchain and Smart Contracts with the aim of improving mutual trust amongst the actors of the ecosystem and increasing the security of the shared data.",
         "project_topic": "enershare",
         "project_tags": [
-            "energy-communities",
-            "enershare",
             "ostec",
+            "python",
+            "enershare",
             "price-optimization",
+            "dataspaces",
+            "renewable-energy-communities",
             "enpower",
             "client-library",
-            "renewable-energy-communities",
-            "dataspaces",
-            "energy",
             "tno-security-gateway",
-            "python"
+            "energy",
+            "energy-communities"
         ],
         "top_repositories": [
             {
@@ -266,16 +266,16 @@
         "project_description": "GREEN.DAT.AI aims to channel the potential of AI towards the goals of the European Green Deal, by developing novel Energy-Efficient Large-Scale Data Analytics Services, ready-to-use in industrial AI-based systems, while reducing the environmental impact of data management processes.",
         "project_topic": "greendatai",
         "project_tags": [
-            "enershare",
-            "collaborative-forecasting",
-            "machine-learning-algorithms",
-            "client-library",
-            "data-sharing",
-            "data-marketplace",
-            "energy",
             "greendatai",
+            "python",
+            "data-marketplace",
+            "enershare",
+            "machine-learning-algorithms",
+            "data-sharing",
+            "collaborative-forecasting",
             "data-sharing-incentives",
-            "python"
+            "client-library",
+            "energy"
         ],
         "top_repositories": [
             {
@@ -334,14 +334,14 @@
         "project_description": "InterConnect gathers 50 European entities to develop and demonstrate advanced solutions for connecting and converging digital homes and buildings with the electricity sector.",
         "project_topic": "interconnect",
         "project_tags": [
-            "incentives",
-            "causality",
             "interconnect",
+            "python",
+            "causality",
             "paper",
-            "energy",
             "recommender",
-            "electric-vehicles",
-            "python"
+            "energy",
+            "incentives",
+            "electric-vehicles"
         ],
         "top_repositories": [
             {
@@ -419,8 +419,8 @@
                 ]
             },
             {
-                "name": "ATTEST-WP2-T2.5-Day-Ahead-Aggregator-Tool",
-                "url": "https://github.com/INESCTEC/ATTEST-WP2-T2.5-Day-Ahead-Aggregator-Tool",
+                "name": "ATTEST-WP2-T2.5-Real-Time-Aggregator-Tool",
+                "url": "https://github.com/INESCTEC/ATTEST-WP2-T2.5-Real-Time-Aggregator-Tool",
                 "stars": 0,
                 "is_fork": true,
                 "topics": [
@@ -440,8 +440,8 @@
         "project_description": "InterSTORE is an EU-funded project that aims to deploy and demonstrate a set of interoperable Open-Source tools to integrate Distributed Energy Storage (DES) and Distributed Energy Resources (DER), to enable the hybridization, utilisation and monetisation of storage flexibility, within a real-life environment.",
         "project_topic": "interstore",
         "project_tags": [
-            "energy",
-            "interstore"
+            "interstore",
+            "energy"
         ],
         "top_repositories": [
             {
@@ -465,8 +465,8 @@
                 ]
             },
             {
-                "name": "InterSTORE---interoperability-common",
-                "url": "https://github.com/INESCTEC/InterSTORE---interoperability-common",
+                "name": "InterSTORE---Data-Space-Connector-UI",
+                "url": "https://github.com/INESCTEC/InterSTORE---Data-Space-Connector-UI",
                 "stars": 0,
                 "is_fork": true,
                 "topics": [
@@ -512,12 +512,12 @@
         "project_description": "Python library for the optimal scheduling of Renewable Energy Community assets and the computation of local energy market prices. It combines MILP-based individual and collective optimisation of PV, batteries and behind-the-meter flexible loads (EVs, water heaters, HVAC and heat pumps) with several pricing mechanisms, rewarding internal transactions over trading with external suppliers, for both pre- and post-delivery timeframes.",
         "project_topic": "ostec",
         "project_tags": [
-            "energy-communities",
-            "enershare",
             "ostec",
+            "python",
+            "enershare",
             "enpower",
             "energy",
-            "python"
+            "energy-communities"
         ],
         "top_repositories": [
             {
@@ -546,12 +546,12 @@
         "project_description": "Python library for sizing and planning the operation of Renewable Energy Communities. A collective MILP optimisation determines the optimal investments in new renewable generation and storage capacity, while scheduling batteries, behind-the-meter flexible loads (EVs, water heaters, heat pumps and HVAC) and internal exchanges in a local market pool, minimising the community\u2019s total operation and investment costs.",
         "project_topic": "sitec",
         "project_tags": [
-            "energy-communities",
+            "python",
             "enershare",
-            "enpower",
             "sitec",
+            "enpower",
             "energy",
-            "python"
+            "energy-communities"
         ],
         "top_repositories": [
             {
@@ -580,10 +580,10 @@
         "project_description": "API service for assessing the demand flexibility of energy community members. It estimates each consumer\u2019s hourly price elasticity of demand with a causal-inference model (EconML and XGBoost) enriched with weather data, groups consumers into behavioural clusters, and computes cost- and energy-optimal schedules for electric water heaters, identifying who can respond, how much they can shift and what it is worth.",
         "project_topic": "fatec",
         "project_tags": [
-            "energy-communities",
+            "python",
             "fatec",
             "energy",
-            "python",
+            "energy-communities",
             "flexibility"
         ],
         "top_repositories": [
@@ -612,10 +612,10 @@
         "project_description": "A plug-and-play hardware and software solution that effortlessly transforms any agricultural robot into a fully autonomous system.",
         "project_topic": "navibox",
         "project_tags": [
-            "robotics",
-            "agro-food",
+            "slam",
             "navibox",
-            "slam"
+            "agro-food",
+            "robotics"
         ],
         "top_repositories": [
             {
@@ -662,8 +662,8 @@
         "project_description": "RicoSLAM focuses on advancing long-term Simultaneous Localization and Mapping (SLAM) for wheeled mobile robots operating in industrial environments. Key research areas include automatic mobile robot calibration, various SLAM formulations, and the use of ray tracing techniques to handle dynamic sensor observations.",
         "project_topic": "ricoslam",
         "project_tags": [
-            "robotics",
-            "ricoslam"
+            "ricoslam",
+            "robotics"
         ],
         "top_repositories": [
             {
@@ -707,8 +707,8 @@
         "project_description": "Apostles aims at creating small wheeled mobile platforms with multimodal perception systems for R&D and STEM activities. Main goal is to bridge the gap between theory and practice, providing open-source hardware, electronics documentation, schematics, mechanical designs, tools, and code for researchers, educators, and students.",
         "project_topic": "apostles",
         "project_tags": [
-            "robotics",
-            "apostles"
+            "apostles",
+            "robotics"
         ],
         "top_repositories": [
             {
@@ -733,12 +733,12 @@
         "project_description": "YAKE! is a light-weight unsupervised automatic keyword extraction method which rests on text statistical features extracted from single documents to select the most important keywords of a text.",
         "project_topic": "ai",
         "project_tags": [
-            "single-document",
             "keyword-extraction",
             "ai",
+            "unsupervised-approach",
+            "single-document",
             "corpus-independent",
-            "domain-and-language-independent",
-            "unsupervised-approach"
+            "domain-and-language-independent"
         ],
         "top_repositories": [
             {
