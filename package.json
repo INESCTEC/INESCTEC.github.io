@@ -11,7 +11,7 @@
     "@fortawesome/react-fontawesome": "^3.5.0",
     "@primer/octicons-react": "^19.11.0",
     "@testing-library/dom": "^10.4.2",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^13.5.0",
     "antd": "^6.7.0",
