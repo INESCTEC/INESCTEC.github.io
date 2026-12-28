@@ -7,14 +7,14 @@
         "project_description": "GridSights is a modular API for managing grid topology, processing historical data, and performing distributed state estimation to predict voltages at unmeasured nodes. VoltTune is a Python tool that detects and corrects voltage violations in distribution networks using a greedy optimisation algorithm, historical sensitivity matrices, and available flexibility (load reduction or injection).",
         "project_topic": "dd-tools-lv-grids",
         "project_tags": [
-            "power-systems",
-            "energy",
-            "energy-management",
-            "state-estimation",
-            "smart-grids",
-            "dd-tools-lv-grids",
             "voltage-prediction",
-            "low-voltage-grids"
+            "dd-tools-lv-grids",
+            "smart-grids",
+            "energy",
+            "low-voltage-grids",
+            "state-estimation",
+            "energy-management",
+            "power-systems"
         ],
         "top_repositories": [
             {
@@ -55,10 +55,10 @@
         "project_description": "Modular forecasting service for MV and LV grid nodes integrates data ingestion, cleansing, and storage with state-of-the-art predictive models for short-term consumption and generation forecasting (up to 96 hours ahead). The service processes active and reactive power time series, incorporates external inputs such as numerical weather predictions, and computes error metrics to assess model accuracy. It also provides configurable access to forecasts and measurements through non-relational databases.",
         "project_topic": "predigrid",
         "project_tags": [
-            "energy",
-            "predigrid",
             "forecasting-time-series",
-            "forecasting"
+            "forecasting",
+            "energy",
+            "predigrid"
         ],
         "top_repositories": [
             {
@@ -167,11 +167,11 @@
         "project_description": "Collaborative analytics for the Energy Sector based on innovative collaborative forecasting algorithms that improve renewable energy or load predictability by combining data from different data owners.",
         "project_topic": "predico",
         "project_tags": [
-            "collaborative-forecasting",
-            "ensemble-machine-learning",
-            "data-market",
             "time-series-forecasting",
-            "predico"
+            "predico",
+            "data-market",
+            "collaborative-forecasting",
+            "ensemble-machine-learning"
         ],
         "top_repositories": [
             {
@@ -199,17 +199,17 @@
         "project_description": "Enershare defines a Data-Driven Reference Architecture for the energy domain, which is compliant with FIWARE, IDSA and GAIA-X. It creates a marketplace based on Blockchain and Smart Contracts with the aim of improving mutual trust amongst the actors of the ecosystem and increasing the security of the shared data.",
         "project_topic": "enershare",
         "project_tags": [
-            "price-optimization",
-            "energy",
-            "client-library",
-            "python",
-            "dataspaces",
-            "enpower",
-            "energy-communities",
-            "renewable-energy-communities",
             "ostec",
+            "energy",
+            "renewable-energy-communities",
+            "client-library",
+            "price-optimization",
+            "dataspaces",
             "tno-security-gateway",
-            "enershare"
+            "enershare",
+            "energy-communities",
+            "enpower",
+            "python"
         ],
         "top_repositories": [
             {
@@ -267,15 +267,15 @@
         "project_topic": "greendatai",
         "project_tags": [
             "data-marketplace",
-            "data-sharing",
-            "greendatai",
-            "collaborative-forecasting",
             "energy",
+            "collaborative-forecasting",
             "client-library",
+            "data-sharing",
+            "machine-learning-algorithms",
+            "enershare",
             "python",
             "data-sharing-incentives",
-            "enershare",
-            "machine-learning-algorithms"
+            "greendatai"
         ],
         "top_repositories": [
             {
@@ -288,6 +288,20 @@
                     "enershare",
                     "collaborative-forecasting",
                     "data-sharing-incentives",
+                    "greendatai",
+                    "data-marketplace",
+                    "energy"
+                ]
+            },
+            {
+                "name": "data-sharing-barter-incentives-client",
+                "url": "https://github.com/INESCTEC/data-sharing-barter-incentives-client",
+                "stars": 2,
+                "is_fork": false,
+                "topics": [
+                    "client-library",
+                    "python",
+                    "enershare",
                     "greendatai",
                     "data-marketplace",
                     "energy"
@@ -307,20 +321,6 @@
                     "data-marketplace",
                     "energy"
                 ]
-            },
-            {
-                "name": "data-sharing-barter-incentives-client",
-                "url": "https://github.com/INESCTEC/data-sharing-barter-incentives-client",
-                "stars": 2,
-                "is_fork": false,
-                "topics": [
-                    "client-library",
-                    "python",
-                    "enershare",
-                    "greendatai",
-                    "data-marketplace",
-                    "energy"
-                ]
             }
         ],
         "total_stars": 7,
@@ -334,14 +334,14 @@
         "project_description": "InterConnect gathers 50 European entities to develop and demonstrate advanced solutions for connecting and converging digital homes and buildings with the electricity sector.",
         "project_topic": "interconnect",
         "project_tags": [
-            "energy",
-            "recommender",
+            "electric-vehicles",
             "paper",
-            "interconnect",
-            "python",
-            "causality",
+            "energy",
             "incentives",
-            "electric-vehicles"
+            "recommender",
+            "causality",
+            "interconnect",
+            "python"
         ],
         "top_repositories": [
             {
@@ -399,8 +399,8 @@
         ],
         "top_repositories": [
             {
-                "name": "ATTEST-WP2.6-Market-Simulator",
-                "url": "https://github.com/INESCTEC/ATTEST-WP2.6-Market-Simulator",
+                "name": "ATTEST-shared-resource-planning",
+                "url": "https://github.com/INESCTEC/ATTEST-shared-resource-planning",
                 "stars": 0,
                 "is_fork": true,
                 "topics": [
@@ -409,8 +409,8 @@
                 ]
             },
             {
-                "name": "ATTEST-shared-resource-planning",
-                "url": "https://github.com/INESCTEC/ATTEST-shared-resource-planning",
+                "name": "ATTEST-WP2.6-Market-Simulator",
+                "url": "https://github.com/INESCTEC/ATTEST-WP2.6-Market-Simulator",
                 "stars": 0,
                 "is_fork": true,
                 "topics": [
@@ -512,12 +512,12 @@
         "project_description": "Python library for the optimal scheduling of Renewable Energy Community assets and the computation of local energy market prices. It combines MILP-based individual and collective optimisation of PV, batteries and behind-the-meter flexible loads (EVs, water heaters, HVAC and heat pumps) with several pricing mechanisms, rewarding internal transactions over trading with external suppliers, for both pre- and post-delivery timeframes.",
         "project_topic": "ostec",
         "project_tags": [
-            "energy",
-            "enershare",
-            "python",
-            "energy-communities",
             "ostec",
-            "enpower"
+            "energy",
+            "energy-communities",
+            "enershare",
+            "enpower",
+            "python"
         ],
         "top_repositories": [
             {
@@ -547,11 +547,11 @@
         "project_topic": "sitec",
         "project_tags": [
             "energy",
-            "enershare",
-            "python",
             "sitec",
             "energy-communities",
-            "enpower"
+            "enershare",
+            "enpower",
+            "python"
         ],
         "top_repositories": [
             {
@@ -580,11 +580,11 @@
         "project_description": "API service for assessing the demand flexibility of energy community members. It estimates each consumer\u2019s hourly price elasticity of demand with a causal-inference model (EconML and XGBoost) enriched with weather data, groups consumers into behavioural clusters, and computes cost- and energy-optimal schedules for electric water heaters, identifying who can respond, how much they can shift and what it is worth.",
         "project_topic": "fatec",
         "project_tags": [
-            "energy",
             "fatec",
-            "python",
+            "flexibility",
+            "energy",
             "energy-communities",
-            "flexibility"
+            "python"
         ],
         "top_repositories": [
             {
@@ -612,10 +612,10 @@
         "project_description": "A plug-and-play hardware and software solution that effortlessly transforms any agricultural robot into a fully autonomous system.",
         "project_topic": "navibox",
         "project_tags": [
-            "slam",
             "navibox",
             "agro-food",
-            "robotics"
+            "robotics",
+            "slam"
         ],
         "top_repositories": [
             {
@@ -733,12 +733,12 @@
         "project_description": "YAKE! is a light-weight unsupervised automatic keyword extraction method which rests on text statistical features extracted from single documents to select the most important keywords of a text.",
         "project_topic": "ai",
         "project_tags": [
-            "keyword-extraction",
             "ai",
-            "single-document",
             "domain-and-language-independent",
-            "corpus-independent",
-            "unsupervised-approach"
+            "unsupervised-approach",
+            "single-document",
+            "keyword-extraction",
+            "corpus-independent"
         ],
         "top_repositories": [
             {
